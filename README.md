@@ -41,8 +41,12 @@ Chaque déclenchement est noté dans un journal. Si une automatisation n'a pas t
 ## Installer
 
 1. Ouvrez la [dernière version](https://github.com/Dano7762/sitot/releases/latest) depuis votre téléphone et touchez le fichier `.apk` en bas de la page.
-2. Ouvrez le fichier téléchargé. Android demande d'autoriser l'installation depuis votre navigateur : acceptez.
-3. Au premier lancement, Sitôt vous montre les réglages à faire. Ça prend une minute.
+2. Ouvrez le fichier téléchargé. Android demande d'autoriser l'installation depuis votre navigateur (Chrome, par exemple) : activez l'option, puis revenez en arrière.
+3. Google Play Protect peut proposer d'analyser l'application. Acceptez l'analyse : Sitôt la passe sans problème.
+4. Selon la marque du téléphone, une vérification de plus peut s'afficher, par exemple l'analyse de sécurité de Xiaomi. Laissez-la faire, puis confirmez l'installation.
+5. Au premier lancement, Sitôt vous montre les réglages à faire. Ça prend une minute.
+
+Ces avertissements sont normaux. Android les affiche pour toute application installée en dehors du Play Store, quelle qu'elle soit. Ils ne signalent pas un problème dans Sitôt.
 
 Il faut Android 8.0 ou plus récent.
 

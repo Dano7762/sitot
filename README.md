@@ -54,9 +54,31 @@ Sitôt vérifie une fois par jour s'il existe une nouvelle version ici. Si c'est
 
 Pas de compte, pas de publicité, pas de statistiques envoyées. Sitôt ne contacte Internet que dans deux cas : quand une de vos automatisations fait une requête web, et une fois par jour pour demander à GitHub le numéro de la dernière version. Cette demande ne contient rien sur vous.
 
+## Les autorisations demandées
+
+Sitôt ne demande rien d'avance. Une autorisation n'est réclamée qu'au moment où vous ajoutez une automatisation qui en a besoin, et l'écran d'édition vous dit laquelle manque. Vous pouvez en refuser une : seules les automatisations qui s'en servent s'arrêtent.
+
+| Autorisation | À quoi elle sert |
+|---|---|
+| Notifications | Afficher vos notifications, et celle qui garde Sitôt actif en arrière-plan |
+| Alarmes et rappels | Déclencher à l'heure exacte (heure fixe, intervalle, lever et coucher du soleil) |
+| Position (« toujours autoriser ») | Connaître le nom du Wi-Fi, noter une position, calculer l'heure du lever du soleil |
+| Appareils à proximité (Bluetooth) | Savoir quel appareil Bluetooth se connecte ou se déconnecte |
+| Agenda | Vérifier si un événement est en cours |
+| Modifier les paramètres système | Régler la luminosité, la rotation de l'écran ou le délai de mise en veille |
+| Accès « Ne pas déranger » | Activer ou couper le mode Ne pas déranger |
+| Affichage par-dessus les autres applis | Ouvrir une appli, une page web ou un réveil alors que Sitôt est en arrière-plan |
+| Accès aux notifications | Réagir à une notification reçue, ou en effacer |
+| Service d'accessibilité | Toucher un bouton à votre place, savoir quelle appli s'ouvre (voir plus bas) |
+| Ignorer l'optimisation de la batterie | Éviter que le téléphone n'endorme Sitôt |
+
+Sitôt utilise aussi quelques autorisations qu'Android accorde sans rien demander : Internet (requêtes web de vos automatisations et vérification des mises à jour), état du réseau et du Wi-Fi, vibreur, redémarrage du téléphone (pour relancer vos automatisations), et la création de réveils dans l'appli Horloge.
+
+Sitôt n'a accès ni à vos SMS, ni à vos appels, ni à vos contacts, ni à vos photos, ni au micro ou à l'appareil photo.
+
 ## Le service d'accessibilité
 
-Les actions « Toucher un texte à l'écran » et « Revenir à l'accueil » passent par le service d'accessibilité d'Android. Il ne sert qu'à ça, seulement quand une de vos automatisations le demande, et vous pouvez le couper quand vous voulez. Le reste de l'appli fonctionne sans.
+Le déclencheur « Une appli s'ouvre » et les actions « Toucher un texte à l'écran » et « Revenir à l'accueil » passent par le service d'accessibilité d'Android. Il ne sert qu'à ça, seulement quand une de vos automatisations le demande, et vous pouvez le couper quand vous voulez. Le reste de l'appli fonctionne sans.
 
 Cette version se déclare aussi « outil d'accessibilité ». Depuis Android 17, certaines applis, comme Bien-être numérique, cachent leur écran aux autres applis d'automatisation. Grâce à ce réglage, Sitôt peut encore y toucher un bouton, par exemple pour lancer le mode coucher.
 

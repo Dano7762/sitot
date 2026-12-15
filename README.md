@@ -32,7 +32,15 @@ Vous écrivez une phrase : « Quand… alors… ». Sitôt la fait tourner, mêm
 
 **Agir.** Programmer un réveil, régler la luminosité, la sonnerie ou le volume, activer Ne pas déranger, allumer la lampe torche, envoyer une notification, lire un texte à voix haute, appeler une adresse web, ouvrir une appli et toucher un bouton à votre place.
 
-Il y a aussi des « si… sinon », des attentes, des variables et des calculs, pour ceux qui veulent aller plus loin. La liste complète est dans le [journal des versions](https://github.com/Dano7762/sitot/releases).
+Il y a aussi des « si… sinon », des attentes, des variables et des calculs, pour ceux qui veulent aller plus loin.
+
+## Guide et exemples
+
+- [Le guide](aide/README.md) : comment une automatisation fonctionne, les conditions, les variables, le journal, l'import depuis MacroDroid.
+- [Toutes les briques](aide/briques.md) : la liste complète des déclencheurs, conditions et actions.
+- [Exemples](aide/exemples.md) : des automatisations toutes faites, expliquées pas à pas.
+
+Les nouveautés de chaque version sont dans le [journal des versions](https://github.com/Dano7762/sitot/releases).
 
 ## Quand ça ne marche pas, Sitôt dit pourquoi
 

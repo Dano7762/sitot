@@ -13,7 +13,7 @@ Modèle de la Galerie, à compléter.
 
 Touchez la notification : Maps s'ouvre sur l'endroit où vous vous êtes garé.
 
-Pour retrouver la voiture plus tard, depuis un widget, créez `PositionVoiture` dans **Fiabilité → Variables communes**, puis une seconde automatisation :
+Pour retrouver la voiture plus tard, depuis un widget, créez `PositionVoiture` dans **Réglages → Variables communes**, puis une seconde automatisation :
 
 > **Quand** je touche le widget *1* de l'écran d'accueil  
 > **Faire** : Ouvrir la position *{PositionVoiture}* dans Maps

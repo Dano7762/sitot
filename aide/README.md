@@ -54,7 +54,7 @@ Une variable inconnue reste écrite telle quelle : `{Inconnue}` s'affiche « {In
 
 À partir de la version 0.2.6, une variable **appartient à son automatisation**. Deux automatisations qui utilisent chacune `{Notification}` ont chacune la leur et ne se gênent pas.
 
-Pour que plusieurs automatisations se **partagent** une variable, créez-la dans l'onglet **Fiabilité → Variables communes** (touchez *Ajouter*). Elle est alors la même partout, et Sitôt la propose quand vous choisissez une variable. Supprimer une variable commune la rend de nouveau propre à chaque automatisation.
+Pour que plusieurs automatisations se **partagent** une variable, créez-la dans l'onglet **Réglages → Variables communes** (touchez *Ajouter*). Elle est alors la même partout, et Sitôt la propose quand vous choisissez une variable. Supprimer une variable commune la rend de nouveau propre à chaque automatisation.
 
 Exemple : « Où est ma voiture » enregistre la position dans `PositionVoiture`, et une autre automatisation, lancée par un widget, ouvre `{PositionVoiture}` dans Maps. `PositionVoiture` doit être une variable commune.
 

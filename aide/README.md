@@ -22,6 +22,8 @@ Les mots en couleur sont des réglages : touchez-en un pour le changer. Un mot a
 
 Pour créer une automatisation, touchez **＋** dans l'onglet *Mes autos*. Le bouton **▶ Tester** la lance tout de suite, sans attendre son déclencheur, et affiche le résultat de chaque action.
 
+Pour changer l'ordre des actions, gardez le doigt appuyé sur un bloc, puis faites-le glisser vers le haut ou vers le bas. Le menu ⋮ d'un bloc propose aussi *Monter*, *Descendre* et *Supprimer*.
+
 ## Plusieurs « Quand »
 
 Une automatisation peut partir de plusieurs événements : touchez **+ Ou quand…** sous le premier déclencheur. Un seul suffit à la lancer.
@@ -95,7 +97,7 @@ Dans l'onglet **Galerie** :
 
 - **Exporter** enregistre toutes vos automatisations dans un fichier, à garder ou à envoyer.
 - **Importer** relit un tel fichier, par exemple sur un nouveau téléphone. Les automatisations importées arrivent éteintes : vérifiez-les, puis allumez-les.
-- **Importer** accepte aussi les macros **MacroDroid** (fichiers `.macro`, plusieurs à la fois). Ce qui n'a pas d'équivalent dans Sitôt est listé à la fin, et signalé dans l'automatisation par une étape « ⚠ À refaire à la main ». Les variables globales de MacroDroid deviennent des variables communes.
+- **Importer** accepte aussi les macros **MacroDroid** (fichiers `.macro`, plusieurs à la fois). Ce qui n'a pas d'équivalent dans Sitôt est décrit en français à la fin, et signalé dans l'automatisation par une étape « ⚠ À refaire à la main ». Les variables globales de MacroDroid deviennent des variables communes.
 
 La Galerie propose aussi des modèles prêts à l'emploi, à ajouter en un geste puis à adapter.
 
